@@ -6,9 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HTML Table</title>
     <style>
-        td {
-            /* margin: 1px solid black; */
+        table {
+            border-collapse: collapse;
+        }
+
+        td,
+        thead {
             border: 1px solid gray;
+            text-align: center;
+            padding: 3px 10px;
+        }
+
+        thead {
+            background-color: rgba(127, 221, 255, 0.114);
+            font-weight: 800;
+        }
+
+        tfoot td {
+            font-size: 0.5rem;
         }
     </style>
 </head>
@@ -17,39 +32,53 @@
     <main>
         <h2>HTML Table</h2>
 
-       <table>
-        <tbody>
-            <tr>
-                <td>Messi</td>
-                <td>striker</td>
-                <td>argentina@gmail.com</td>
-            </tr>
-        </tbody>
-           <tbody>
-            <tr>
-                <td>Rolando</td>
-                <td>striker</td>
-                <td>portogal@gmail.com</td>
-            </tr>
-        </tbody>
-           <tbody>
-            <tr>
-                <td>Neymar</td>
-                <td>striker</td>
-                <td>brazil@gmail.com</td>
-            </tr>
-        </tbody>
-       </table>
+        <table>
+            <caption>Data for players</caption>
+            <thead>
+                <tr>
+                    <td>Name</td>
+                    <td>Position</td>
+                    <td>Email</td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Messi</td>
+                    <td>striker</td>
+                    <td>argentina@gmail.com</td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td>Rolando</td>
+                    <td>striker</td>
+                    <td>portogal@gmail.com</td>
+                </tr>
+            </tbody>
+            <tbody>
+                <tr>
+                    <td>Neymar</td>
+                    <td>striker</td>
+                    <td>brazil@gmail.com</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">By FIFA</td>
+                </tr>
+            </tfoot>
+        </table>
+
     </main>
 
     <ul>
         <li>table: table</li>
         <li>table head: thead</li>
         <li>table body: tbody</li>
-        <li>table: tr</li>
-        <li>table: td </li>
-        <li></li>
-        <li></li>
+        <li>table row: tr</li>
+        <li>table data: td </li>
+        <li>table heading: th</li>
+        <li>table fotter: tfoot</li>
     </ul>
 </body>
 
